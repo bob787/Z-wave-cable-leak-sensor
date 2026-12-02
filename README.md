@@ -1,3 +1,4 @@
+
 # Z-wave-cable-leak-sensor
 Create a Z-wave cable leak sensor by combining the Aeotec Water Sensor 8 with a Shelly Flood Leak detection cable
 
@@ -14,7 +15,7 @@ This is a zero code and completely reversible project. This is the process to co
 
 You cannot use a commercial 3.5mm stereo to 2.5mm mono adapter, like this one, because they do not connect the ring terminal to anything. 
 
-<img width="447" height="447" alt="Wont-work" src="https://github.com/user-attachments/assets/d58984d4-eb58-4a47-bfb1-793ccd769a39" />
+<img width="1280" height="628" alt="IMG_3746 Large" src="https://github.com/user-attachments/assets/dcc093e2-6cfc-4e0b-9ab6-c1a8cff89a93" />
 
 The workaround is to make an adapter, connecting the tip and ring wires from a 3 wire female 3.5mm TRS jack to the tip and sleeve wires of a 2 wire 2.5mm TS male plug. The leak sensor is triggered by a connection between the Tip and the Ring of the jack as shown below. The sleeve wire of the 3.5mm jack is not needed.
 
